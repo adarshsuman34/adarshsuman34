@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi, I'm Aadarsh Suman 👋</h1>
 
-<h3 align="center">Computer Science Student | Developer | Tech Enthusiast</h3>
+<h3 align="center">Software Developer | Embedded Systems & IoT Enthusiast | CSE Undergraduate</h3>
 
 <p align="center">
   Building technology to solve real-world problems.
@@ -26,6 +26,16 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+### Embedded Systems & IoT
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![IoT](https://img.shields.io/badge/Internet_of_Things-0078D4?style=for-the-badge)
+![Microcontrollers](https://img.shields.io/badge/Microcontrollers-34495E?style=for-the-badge)
+![Sensors](https://img.shields.io/badge/Sensors-FF6F00?style=for-the-badge)
+![RFID](https://img.shields.io/badge/RFID-7047A3?style=for-the-badge)
+![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-455A64?style=for-the-badge)
 ## 🔭 Projects & Plans
 
 - Retail POS and Inventory Management System (Planned)
